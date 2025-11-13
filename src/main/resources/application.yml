@@ -1,0 +1,31 @@
+spring:
+  redis:
+    host: 192.168.0.219
+    port: 6379
+    password: jhsz0603
+    database: 0
+    timeout: 3000ms
+    lettuce:
+      pool:
+        max-active: 8
+        max-wait: -1ms
+        max-idle: 8
+        min-idle: 0
+
+  thymeleaf:
+    cache: false
+    mode: HTML
+    encoding: UTF-8
+
+# 图形验证码配置
+captcha:
+  width: 160
+  height: 50
+  length: 4
+  expire-seconds: 300
+  font-size: 24
+
+# 短信验证码配置
+sms:
+  code-length: 6
+  expire-seconds: 300
